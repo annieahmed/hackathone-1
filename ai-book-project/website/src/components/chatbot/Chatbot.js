@@ -43,7 +43,7 @@ const Chatbot = ({ backendUrl = 'http://localhost:8000' }) => {
       }
 
       const data = await response.json();
-      
+
       const botMessage = {
         id: Date.now() + 1,
         text: data.answer,
@@ -54,14 +54,14 @@ const Chatbot = ({ backendUrl = 'http://localhost:8000' }) => {
       setMessages(prev => [...prev, botMessage]);
     } catch (error) {
       console.error('Error getting response:', error);
-      
+
       const errorMessage = {
         id: Date.now() + 1,
         text: "Sorry, I encountered an error. Please try again.",
         sender: 'bot',
         isError: true
       };
-      
+
       setMessages(prev => [...prev, errorMessage]);
     } finally {
       setIsLoading(false);

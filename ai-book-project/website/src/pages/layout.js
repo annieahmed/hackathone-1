@@ -1,6 +1,6 @@
 import React from 'react';
 import Layout from '@theme/Layout';
-import { Chatbot } from '../components/chatbot';
+import Chatbot from '../components/chatbot/Chatbot';
 
 export default function GlobalLayout(props) {
   const { children, ...layoutProps } = props;

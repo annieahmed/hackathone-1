@@ -7,7 +7,7 @@
 }
 
 .chatbot-launcher {
-  background-color: #2563eb;
+  background-color: #25c2a0; /* Website's primary color */
   color: white;
   border: none;
   border-radius: 50%;
@@ -19,12 +19,19 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: all 0.3s ease;
+  transition: all 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  will-change: transform;
 }
 
 .chatbot-launcher:hover {
-  background-color: #1d4ed8;
-  transform: scale(1.05);
+  background-color: #21af90; /* Slightly darker on hover */
+  transform: scale(1.2);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+}
+
+.chatbot-launcher:active {
+  transform: scale(0.95);
+  transition: all 0.1s ease-out;
 }
 
 .chatbot {

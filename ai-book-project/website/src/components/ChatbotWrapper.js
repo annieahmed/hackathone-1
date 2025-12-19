@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { Chatbot } from '../components/chatbot';
+import Chatbot from './chatbot/Chatbot';
 
 // This component wraps the entire app to add the chatbot
 const ChatbotWrapper = ({ children }) => {
